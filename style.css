@@ -1,0 +1,17 @@
+body {
+    background-color: lavender;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: purple;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    cursor: pointer;
+}
